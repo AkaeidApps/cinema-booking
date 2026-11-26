@@ -42,6 +42,13 @@ analyzer:
     - "**/*.freezed.dart" # Exclude Freezed-generated files specifically.
     - "**/.github/**"
     - "**/.vscode/**"
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
   strong-mode:
     implicit-casts: false # Disable implicit casting to ensure type safety.
     implicit-dynamic: false # Require explicit type annotations instead of using `dynamic`.
